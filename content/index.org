@@ -1,39 +1,16 @@
-#+TITLE: Rakesh Yuvaraj
-#+OPTIONS: title:nil toc:nil num:nil author:nil date:nil
+#+TITLE: Your Name
+#+OPTIONS: num:nil toc:nil author:nil date:nil
 
 #+BEGIN_EXPORT html
-<section class="intro">
-  <p class="kicker">Researcher in climate change</p>
-  <h1>Rakesh Yuvaraj</h1>
-  <p class="lead">[Two sentences that say who you are and what drives your work.]</p>
-  <p>[A short paragraph on what you do: your current research questions, the places or data you work with, and the methods you use.]</p>
-  <p>[A line or two on current projects, funding, or collaborations.]</p>
-</section>
+<img class="portrait" src="/static/images/portrait.jpg" alt="Portrait of Your Name">
 #+END_EXPORT
 
-* Students
+I am *Your Name*, a researcher in [your field] at [your institution]. I study [one or two sentences about your work].
 
-#+BEGIN_EXPORT html
-<div class="tabs">
-  <input type="radio" name="students" id="tab-current" checked>
-  <input type="radio" name="students" id="tab-past">
-  <div class="tab-labels">
-    <label for="tab-current">Current</label>
-    <label for="tab-past">Past</label>
-  </div>
-  <div class="panels">
-    <div class="panel panel-current">
-      <ul class="people">
-        <li><strong>[Student name]</strong>, [PhD / MSc], [topic]</li>
-        <li><strong>[Student name]</strong>, [PhD / MSc], [topic]</li>
-      </ul>
-    </div>
-    <div class="panel panel-past">
-      <ul class="people">
-        <li><strong>[Student name]</strong>, [year], [thesis title], now at [place]</li>
-        <li><strong>[Student name]</strong>, [year], [thesis title], now at [place]</li>
-      </ul>
-    </div>
-  </div>
-</div>
-#+END_EXPORT
+Outside the lab I run, and I write about philosophy.
+
+- [[file:research.org][Research]]
+- [[file:writing.org][Writing]]
+- [[file:sport.org][Sport]]
+- [[file:about.org][About]]
+- [[file:blog/index.org][Blog]]

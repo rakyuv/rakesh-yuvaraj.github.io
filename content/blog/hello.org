@@ -1,0 +1,6 @@
+#+TITLE: Hello, world
+#+DATE: 2026-12-25
+#+DESCRIPTION: The first post.
+#+OPTIONS: num:nil toc:nil author:nil date:nil
+
+This is the first post. Write in Org as usual, and the site will list it on the blog index automatically, sorted by date.

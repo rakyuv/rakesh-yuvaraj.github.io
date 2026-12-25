@@ -1,0 +1,4 @@
+#+TITLE: Sport
+#+OPTIONS: num:nil toc:nil author:nil date:nil
+
+I train mostly [running, cycling, etc.]. Training logs and summary numbers are on [[https://www.strava.com/athletes/YOUR_ID][Strava]].

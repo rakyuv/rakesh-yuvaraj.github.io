@@ -1,0 +1,6 @@
+#+TITLE: About
+#+OPTIONS: num:nil toc:nil author:nil date:nil
+
+I am [Your Name]. I [short biography: where you work, what you research, what you enjoy].
+
+You can reach me at [[mailto:you@example.com][you@example.com]].

@@ -1,0 +1,13 @@
+#+TITLE: Research
+#+OPTIONS: num:nil toc:nil author:nil date:nil
+
+I work on [your research area]. Current interests include [topic], [topic], and [topic].
+
+* Publications
+
+Publications will be listed here, pulled from HAL later on.
+
+* Projects
+
+- *Project one.* A short description of what it is and why it matters.
+- *Project two.* Another short description.

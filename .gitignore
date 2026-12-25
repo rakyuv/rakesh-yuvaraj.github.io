@@ -6,6 +6,5 @@
 auto-save-list/
 .org-id-locations
 
-# Secrets
-.env
-*.secret
+# Generated blog index, rebuilt on every publish
+content/blog/index.org
