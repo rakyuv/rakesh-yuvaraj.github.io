@@ -1,16 +1,16 @@
 #+TITLE: Your Name
-#+OPTIONS: num:nil toc:nil author:nil date:nil
+#+DESCRIPTION: Researcher, philosopher, runner.
+#+OPTIONS: toc:nil num:nil author:nil
 
-#+BEGIN_EXPORT html
-<img class="portrait" src="/static/images/portrait.jpg" alt="Portrait of Your Name">
-#+END_EXPORT
+I am a researcher working on <your field> at <your institution>. I think
+about philosophy in the margins of the day, and I run to keep my head clear.
 
-I am *Your Name*, a researcher in [your field] at [your institution]. I study [one or two sentences about your work].
+This site gathers what I do in one place. My papers are listed under
+[[file:research.html][Research]], my essays under [[file:writing.html][Writing]], and my training
+under [[file:sport.html][Sport]]. For who I am, see [[file:about.html][About]].
 
-Outside the lab I run, and I write about philosophy.
+* Lately
 
-- [[file:research.org][Research]]
-- [[file:writing.org][Writing]]
-- [[file:sport.org][Sport]]
-- [[file:about.org][About]]
-- [[file:blog/index.org][Blog]]
+- A new paper on <topic>, now on HAL.
+- An essay on <topic>, published on Medium.
+- A long run through <place>.

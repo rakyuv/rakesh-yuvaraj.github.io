@@ -1,13 +1,9 @@
 #+TITLE: Research
-#+OPTIONS: num:nil toc:nil author:nil date:nil
+#+OPTIONS: toc:nil num:nil author:nil
 
-I work on [your research area]. Current interests include [topic], [topic], and [topic].
+My publications are listed on [[https://hal.science][HAL]]. The list below will be
+added here once you are ready to connect it.
 
-* Publications
+* Selected papers
 
-Publications will be listed here, pulled from HAL later on.
-
-* Projects
-
-- *Project one.* A short description of what it is and why it matters.
-- *Project two.* Another short description.
+- Paper title, venue, year. [[https://hal.science][Link]]

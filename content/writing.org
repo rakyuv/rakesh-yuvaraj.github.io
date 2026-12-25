@@ -1,8 +1,8 @@
 #+TITLE: Writing
-#+OPTIONS: num:nil toc:nil author:nil date:nil
+#+OPTIONS: toc:nil num:nil author:nil
 
-I write about philosophy, mostly on Medium. Here are my recent pieces:
+Essays on philosophy and related questions. Each one is published on Medium.
 
-- [[https://medium.com/@yourhandle][Read everything on Medium]]
+* Essays
 
-You can also read the [[file:blog/index.org][blog]] for shorter notes that live here.
+- Essay title, a line about it. [[https://medium.com/@yourusername][Read on Medium]]

@@ -1,4 +1,9 @@
 #+TITLE: Sport
-#+OPTIONS: num:nil toc:nil author:nil date:nil
+#+OPTIONS: toc:nil num:nil author:nil
 
-I train mostly [running, cycling, etc.]. Training logs and summary numbers are on [[https://www.strava.com/athletes/YOUR_ID][Strava]].
+Running, cycling, and whatever else keeps me moving. Training summaries come
+from Strava.
+
+* Recent
+
+- Summary of a recent session or race.

@@ -1,6 +1,9 @@
 #+TITLE: About
-#+OPTIONS: num:nil toc:nil author:nil date:nil
+#+OPTIONS: toc:nil num:nil author:nil
 
-I am [Your Name]. I [short biography: where you work, what you research, what you enjoy].
+Write a few paragraphs here about who you are, what you study, what you
+care about, and how you spend your time outside the lab.
 
-You can reach me at [[mailto:you@example.com][you@example.com]].
+* Contact
+
+You can reach me at =you@example.org=.
