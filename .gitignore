@@ -1,0 +1,11 @@
+# Emacs backups and lock files
+*~
+\#*\#
+.\#*
+*.elc
+auto-save-list/
+.org-id-locations
+
+# Secrets
+.env
+*.secret
