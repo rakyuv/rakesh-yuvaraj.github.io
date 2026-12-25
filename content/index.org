@@ -1,8 +1,8 @@
-#+TITLE: Your Name
+#+TITLE:Rakesh Yuvaraj
 #+DESCRIPTION: Researcher, philosopher, runner.
 #+OPTIONS: toc:nil num:nil author:nil
 
-I am a researcher working on <your field> at <your institution>. I think
+I am a postdoctoralresearcher working on point-source methane leak modelling  at University of Reims Champagne-Ardenne in Reims, France. I think
 about philosophy in the margins of the day, and I run to keep my head clear.
 
 This site gathers what I do in one place. My papers are listed under
@@ -11,6 +11,6 @@ under [[file:sport.html][Sport]]. For who I am, see [[file:about.html][About]].
 
 * Lately
 
-- A new paper on <topic>, now on HAL.
+- A new paper : "High-resolution modeling of methane plumes: Validation and sensitivity experiments to explore emission quantification approaches",  in E S & T now on HAL.
 - An essay on <topic>, published on Medium.
 - A long run through <place>.
