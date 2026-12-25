@@ -17,14 +17,26 @@
     <li><a href=\"students.html\">Students</a></li>
   </ul>
 </nav>
-<div class=\"main-column\">")
+<main class=\"main-column\">")
 
 (defvar my-site-postamble
-  "</div>
+  "</main>
+<aside class=\"side-panel\">
+  <img class=\"side-photo\" src=\"assets/img/photo.jpg\" alt=\"Photo of Rakesh Yuvaraj\">
+  <h2 class=\"side-name\">Rakesh Yuvaraj</h2>
+  <p class=\"side-role\">Researcher in climate change</p>
+  <p class=\"side-affil\">[Institution, city]</p>
+  <ul class=\"side-links\">
+    <li><a href=\"mailto:you@example.org\">Email</a></li>
+    <li><a href=\"https://orcid.org/0000-0000-0000-0000\">ORCID</a></li>
+    <li><a href=\"https://hal.science/\">HAL</a></li>
+    <li><a href=\"https://www.strava.com/\">Strava</a></li>
+  </ul>
+</aside>
+</div>
 <footer class=\"site-footer\">
   Rakesh Yuvaraj &middot; Climate change research
-</footer>
-</div>")
+</footer>")
 
 (setq org-publish-project-alist
       `(("site-pages"
