@@ -1,0 +1,45 @@
+#+TITLE: Rakesh Yuvaraj
+#+OPTIONS: title:nil toc:nil num:nil author:nil date:nil
+
+#+BEGIN_EXPORT html
+<section class="intro">
+  <div class="intro-text">
+    <p class="kicker">Researcher in climate change</p>
+    <h1>Rakesh Yuvaraj</h1>
+    <p class="lead">[Two sentences that say who you are and what drives your work.]</p>
+    <p>[A short paragraph on what you do: your current research questions, the places or data you work with, and the methods you use.]</p>
+    <p>[A line or two on your affiliation, funding, or collaborations, if you want them visible.]</p>
+  </div>
+  <figure class="photo">
+    <img src="assets/img/photo.jpg" alt="Photo of Rakesh Yuvaraj">
+    <figcaption>[Optional caption]</figcaption>
+  </figure>
+</section>
+#+END_EXPORT
+
+* Students
+
+#+BEGIN_EXPORT html
+<div class="tabs">
+  <input type="radio" name="students" id="tab-current" checked>
+  <input type="radio" name="students" id="tab-past">
+  <div class="tab-labels">
+    <label for="tab-current">Current</label>
+    <label for="tab-past">Past</label>
+  </div>
+  <div class="panels">
+    <div class="panel panel-current">
+      <ul class="people">
+        <li><strong>[Student name]</strong>, [PhD / MSc], [topic]</li>
+        <li><strong>[Student name]</strong>, [PhD / MSc], [topic]</li>
+      </ul>
+    </div>
+    <div class="panel panel-past">
+      <ul class="people">
+        <li><strong>[Student name]</strong>, [year], [thesis title], now at [place]</li>
+        <li><strong>[Student name]</strong>, [year], [thesis title], now at [place]</li>
+      </ul>
+    </div>
+  </div>
+</div>
+#+END_EXPORT
