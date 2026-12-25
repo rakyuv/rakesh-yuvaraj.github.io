@@ -9,6 +9,8 @@
 
 * { box-sizing: border-box; }
 
+/* The body is the three-column grid. Org's preamble, content and
+   postamble wrappers are its three children, in that order. */
 body {
   margin: 0;
   font-family: Georgia, "Iowan Old Style", serif;
@@ -17,20 +19,18 @@ body {
     radial-gradient(circle at 85% 0%, var(--accent-soft), transparent 40%),
     var(--paper);
   line-height: 1.65;
-}
-
-/* Three columns: contents | main | side panel */
-.layout {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr) 300px;
   min-height: 100vh;
 }
 
-/* Left: table of contents */
-.sidebar {
+/* Left column: table of contents (Org's #preamble wrapper) */
+#preamble {
   position: sticky;
   top: 0;
+  align-self: start;
   height: 100vh;
+  overflow-y: auto;
   padding: 2.5rem 1.25rem;
   border-right: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.55);
@@ -58,11 +58,13 @@ body {
 
 .sidebar a:hover { background: var(--accent); color: #fff; }
 
-/* Middle: content */
-.main-column {
+/* Middle column: content (Org's #content wrapper) */
+#content {
   min-width: 0;
   padding: 3rem 3rem;
 }
+
+#content h1 { display: none; }
 
 .intro h1 { font-size: 2.6rem; margin: 0.2rem 0 0.6rem; }
 
@@ -101,10 +103,11 @@ body {
 
 .people li { margin-bottom: 0.5rem; }
 
-/* Right: side panel with photo and details */
-.side-panel {
+/* Right column: side panel (Org's #postamble wrapper) */
+#postamble {
   position: sticky;
   top: 0;
+  align-self: start;
   height: 100vh;
   overflow-y: auto;
   padding: 2.5rem 1.5rem;
@@ -129,16 +132,17 @@ body {
 .side-links a:hover { text-decoration: underline; }
 
 .site-footer {
-  padding: 1.5rem 3rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   border-top: 1px solid var(--line);
 }
 
-/* Narrower screens: side panel moves under the main column */
+/* Narrower screens: side panel moves under the content */
 @media (max-width: 1000px) {
-  .layout { grid-template-columns: 200px minmax(0, 1fr); }
-  .side-panel {
+  body { grid-template-columns: 200px minmax(0, 1fr); }
+  #postamble {
     grid-column: 2;
     position: static;
     height: auto;
@@ -149,14 +153,19 @@ body {
 
 /* Phones: everything stacks */
 @media (max-width: 700px) {
-  .layout { grid-template-columns: 1fr; }
-  .sidebar { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
-  .side-panel { grid-column: auto; }
-  .main-column { padding: 2rem 1.25rem; }
+  body { grid-template-columns: 1fr; }
+  #preamble {
+    position: static;
+    height: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  #postamble { grid-column: auto; }
+  #content { padding: 2rem 1.25rem; }
   .intro h1 { font-size: 2rem; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .main-column { animation: rise 0.8s ease-out both; }
+  #content { animation: rise 0.8s ease-out both; }
   @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 }

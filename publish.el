@@ -6,9 +6,9 @@
   (file-name-directory
    (or load-file-name buffer-file-name default-directory)))
 
+;; Left column: table of contents
 (defvar my-site-preamble
-  "<div class=\"layout\">
-<nav class=\"sidebar\">
+  "<nav class=\"sidebar\">
   <a class=\"brand\" href=\"index.html\">Rakesh Yuvaraj</a>
   <ul>
     <li><a href=\"index.html\">About</a></li>
@@ -16,12 +16,11 @@
     <li><a href=\"achievements.html\">Achievements</a></li>
     <li><a href=\"students.html\">Students</a></li>
   </ul>
-</nav>
-<main class=\"main-column\">")
+</nav>")
 
+;; Right column: side panel (photo and details), then the footer
 (defvar my-site-postamble
-  "</main>
-<aside class=\"side-panel\">
+  "<aside class=\"side-panel\">
   <img class=\"side-photo\" src=\"assets/img/photo.jpg\" alt=\"Photo of Rakesh Yuvaraj\">
   <h2 class=\"side-name\">Rakesh Yuvaraj</h2>
   <p class=\"side-role\">Researcher in climate change</p>
@@ -32,11 +31,8 @@
     <li><a href=\"https://hal.science/\">HAL</a></li>
     <li><a href=\"https://www.strava.com/\">Strava</a></li>
   </ul>
-</aside>
-</div>
-<footer class=\"site-footer\">
-  Rakesh Yuvaraj &middot; Climate change research
-</footer>")
+  <p class=\"site-footer\">Rakesh Yuvaraj &middot; Climate change research</p>
+</aside>")
 
 (setq org-publish-project-alist
       `(("site-pages"
@@ -49,6 +45,7 @@
          :with-toc nil
          :with-author nil
          :with-date nil
+         :with-creator nil
          :html-doctype "html5"
          :html-html5-fancy t
          :html-head-include-default-style nil
