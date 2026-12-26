@@ -39,7 +39,9 @@ An empty docs/.nojekyll file is recommended. Not yet confirmed as created.
 - Light and dark colours via CSS variables and prefers-color-scheme.
 - Subtle entrance animation, disabled when prefers-reduced-motion is set.
 - Org default styles turned off (:html-head-include-default-style nil).
-
+- (2026-12-26) Sport map uses MapLibre GL with OpenFreeMap "positron" style. Major roads are hidden via a style filter; forests, water and towns stay visible. No API key needed.
+- (2026-12-26) Ride routes are GPX exports kept outside the repo. `scripts/build_rides.py <gpx-folder>` converts them to a trimmed GeoJSON (start and end points removed within 2 km) at `assets/data/rides.geojson`. Run it manually when new rides are added.
+- (2026-12-26) Leaflet and CARTO/Esri basemaps were dropped because they now require API keys.
 ## Known issue and fix applied
 Text looked too small. Fix: fixed body font size of 20px, html at 100%,
 headings and nav sized in rem. To tune, change the body size in style.css
@@ -51,7 +53,7 @@ and rebuild. Not yet confirmed as resolved.
 - Fill in content: about, research, writing, sport.
 - Research page: connect HAL (author ID or ORCID, build-time fetch).
 - Writing page: link to Medium profile, or use its RSS feed.
-- Sport page: Strava stats (API authorisation, token kept out of git).
+- [x] Sport page: Strava stats (API authorisation, token kept out of git).
 - Later: decide on a domain and point it at GitHub Pages.
 - Later: optional nightly rebuild with GitHub Actions.
 
