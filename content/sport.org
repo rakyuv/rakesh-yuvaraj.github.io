@@ -3,7 +3,8 @@
 #+BEGIN_EXPORT html
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <section class="rides">
-  <div id="rides-map" role="region" aria-label="Map of my long-distance rides"></div>
+  <div id="rides-map" role="region" aria-label="Map of my long-distance rides"
+       style="height: 70vh; min-height: 420px; border-radius: 12px; background: #111;"></div>
   <p class="caption">My long rides since 2023, from Reims to Paris, Lille, Leuven and Rouen. Data from Strava.</p>
 </section>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

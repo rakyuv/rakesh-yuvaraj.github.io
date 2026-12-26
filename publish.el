@@ -13,7 +13,7 @@
   (file-name-directory (or buffer-file-name load-file-name default-directory))
   "Root directory of the website repository.")
 
-(defvar my-rides-gpx-dir (expand-file-name "~/Dropbox/gpx_rides")
+(defvar my-rides-gpx-dir (expand-file-name "~/Dropbox/gpx_rides/")
   "Folder with the GPX exports. Lives outside the repo.")
 
 (defun my-build-rides ()
