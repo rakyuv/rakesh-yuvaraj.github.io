@@ -139,9 +139,3 @@ blockquote {
     }
   }
 }
-.map-toggle { display: flex; gap: 0.5rem; margin-bottom: 0.5rem; }
-.map-toggle button {
-  padding: 0.3rem 0.8rem; border: 1px solid currentColor; border-radius: 6px;
-  background: transparent; color: inherit; cursor: pointer;
-}
-.map-toggle button.active { font-weight: 600; }

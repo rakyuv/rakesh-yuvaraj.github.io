@@ -1,16 +1,11 @@
-const STYLES = {
-  dark:  "https://tiles.openfreemap.org/styles/dark",
-  light: "https://tiles.openfreemap.org/styles/positron",
-};
+const MAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
 
 // Road classes to hide: motorways, trunk roads and primary roads.
 const HIDE_ROADS = /motorway|trunk|primary/;
 
-let rides = null;
-
 const map = new maplibregl.Map({
   container: "rides-map",
-  style: STYLES.dark,
+  style: MAP_STYLE,
   center: [3.5, 49.6],
   zoom: 5,
   attributionControl: { compact: true },
@@ -29,9 +24,12 @@ function cleanStyle() {
   }
 }
 
-// Add the rides after each style loads, since switching styles removes custom layers.
+map.on("load", () => {
+  cleanStyle();
+  addRides();
+});
+
 function addRides() {
-  if (!rides || map.getSource("rides")) return;
   map.addSource("rides", { type: "geojson", data: rides });
   map.addLayer({
     id: "rides-glow", type: "line", source: "rides",
@@ -44,27 +42,15 @@ function addRides() {
   });
 }
 
-map.on("style.load", () => {
-  cleanStyle();
-  addRides();
-});
-
+let rides = null;
 fetch("assets/data/rides.geojson")
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(data => {
     rides = data;
     if (!data.features.length) { console.warn("rides.geojson has no rides"); return; }
-    addRides();
+    if (map.isStyleLoaded()) addRides();
     const bounds = new maplibregl.LngLatBounds();
     data.features.forEach(f => f.geometry.coordinates.forEach(c => bounds.extend(c)));
     map.fitBounds(bounds, { padding: 40, duration: 0 });
   })
   .catch(err => console.error("Could not load rides:", err));
-
-document.querySelectorAll("[data-style]").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll("[data-style]").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    map.setStyle(STYLES[btn.dataset.style]);
-  });
-});
