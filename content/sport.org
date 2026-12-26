@@ -1,5 +1,14 @@
 #+TITLE: Sport
 #+OPTIONS: toc:nil num:nil author:nil
+#+BEGIN_EXPORT html
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<section class="rides">
+  <div id="rides-map" role="region" aria-label="Map of my long-distance rides"></div>
+  <p class="caption">My long rides since 2023, from Reims to Paris, Lille, Leuven and Rouen. Data from Strava.</p>
+</section>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/map.js" defer></script>
+#+END_EXPORT
 
 Running, cycling, and whatever else keeps me moving. Training summaries come
 from Strava.

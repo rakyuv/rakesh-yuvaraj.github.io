@@ -11,4 +11,4 @@ under [[file:sport.html][Sport]]. For who I am, see [[file:about.html][About]].
 * Lately
 
 - New paper: /High-resolution modeling of methane plumes: Validation and sensitivity experiments to explore emission quantification approaches/, published in /Environmental Science & technology/ (2026).
- DOI : [[https://doi.org/10.1021/acs.est.5c15941][10.1021/acs.est.5c15941]] · A preprint of the same article is available on [[https://hal.science/hal-05500324v1][HAL]] .
+  DOI : [[https://doi.org/10.1021/acs.est.5c15941][10.1021/acs.est.5c15941]] · A preprint of the same article is available on [[https://hal.science/hal-05500324v1][HAL]] .

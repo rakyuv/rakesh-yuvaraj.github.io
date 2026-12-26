@@ -1,0 +1,18 @@
+#rides-map {
+  height: 75vh;
+  min-height: 420px;
+  border-radius: 12px;
+  background: var(--surface, #111);
+}
+@media (max-width: 600px) { #rides-map { height: 60vh; } }
+
+/* A subtle orange glow on the routes */
+.leaflet-overlay-pane svg {
+  filter: drop-shadow(0 0 4px rgba(252, 76, 2, 0.6));
+}
+
+/* Make the layer switcher match the dark theme */
+.leaflet-control-layers {
+  background: var(--surface, #1a1a1a);
+  color: var(--text, #eee);
+}

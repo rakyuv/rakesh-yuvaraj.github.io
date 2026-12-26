@@ -13,6 +13,22 @@
   (file-name-directory (or buffer-file-name load-file-name default-directory))
   "Root directory of the website repository.")
 
+(defvar my-rides-gpx-dir (expand-file-name "~/Dropbox/gpx_rides")
+  "Folder with the GPX exports. Lives outside the repo.")
+
+(defun my-build-rides ()
+  "Regenerate assets/data/rides.geojson from the GPX folder."
+  (let ((default-directory my-site-root))
+    (unless (zerop (call-process "python3" nil "*rides-build*" nil
+                                 "scripts/build_rides.py" my-rides-gpx-dir))
+      (error "Ride build failed; see *rides-build* buffer"))))
+
+(defun my-publish-all ()
+  "Rebuild the rides data, then publish the whole site."
+  (interactive)
+  (my-build-rides)
+  (org-publish "website" t))   ; t = force full rebuild
+
 (defvar my-site-name "Rakesh Yuvaraj"
   "Name shown in the footer.")
 
@@ -62,10 +78,10 @@
          :html-head ,my-site-head
          :html-preamble ,(my-site-nav-html)
          :html-postamble ,my-site-footer)
-
+	
         ("site-static"
          :base-directory ,(expand-file-name "assets" my-site-root)
-         :base-extension "css\\|js\\|png\\|jpg\\|jpeg\\|gif\\|svg\\|webp\\|ico\\|pdf"
+         :base-extension "css\\|js\\|geojson\\|png\\|jpg\\|jpeg\\|gif\\|svg\\|webp\\|ico\\|pdf"
          :publishing-directory ,(expand-file-name "docs/assets" my-site-root)
          :recursive t
          :publishing-function org-publish-attachment)
