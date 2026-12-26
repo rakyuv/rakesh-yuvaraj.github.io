@@ -1,6 +1,6 @@
 #+TITLE: Sports
 #+OPTIONS: toc:nil num:nil author:nil
-I have been doing a fair amount of cycling and running recenttly and there are published in my [[https://www.strava.com/athletes/96274540][Strava]]
+I have been doing a fair amount of cycling and running recenttly and these are published in my [[https://www.strava.com/athletes/96274540][Strava]]
 * Cycling
 
 #+BEGIN_EXPORT html
