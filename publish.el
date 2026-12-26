@@ -13,7 +13,7 @@
   (file-name-directory (or buffer-file-name load-file-name default-directory))
   "Root directory of the website repository.")
 
-(defvar my-site-name "Your Name"
+(defvar my-site-name "Rakesh Yuvaraj"
   "Name shown in the footer.")
 
 (defvar my-site-nav
@@ -38,7 +38,7 @@
   "Extra markup placed in the <head> of every page.")
 
 (defvar my-site-footer
-  (format "<p>&copy; %s &middot; <a href=\"https://github.com/yourusername\">GitHub</a></p>"
+  (format "<p>&copy; %s &middot; <a href=\"https://github.com/rakyuv\">GitHub</a></p>"
           my-site-name)
   "Footer markup placed at the bottom of every page.")
 
