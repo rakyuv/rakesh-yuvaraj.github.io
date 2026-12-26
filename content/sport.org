@@ -1,13 +1,17 @@
 #+TITLE: Sport
 #+OPTIONS: toc:nil num:nil author:nil
 #+BEGIN_EXPORT html
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 <section class="rides">
+  <div class="map-toggle">
+    <button type="button" data-style="dark" class="active">Dark</button>
+    <button type="button" data-style="light">Light</button>
+  </div>
   <div id="rides-map" role="region" aria-label="Map of my long-distance rides"
-       style="height: 70vh; min-height: 420px; border-radius: 12px; background: #111;"></div>
-  <p class="caption">My long rides since 2023, from Reims to Paris, Lille, Leuven and Rouen. Data from Strava.</p>
+       style="height: 70vh; min-height: 420px; border-radius: 12px;"></div>
+  <p class="caption">My long rides since 2023, from Reims to Paris, Lille, Leuven and Rouen. Data from Strava. Map data &copy; OpenStreetMap contributors.</p>
 </section>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="assets/js/map.js" defer></script>
 #+END_EXPORT
 
