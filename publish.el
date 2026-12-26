@@ -41,8 +41,11 @@
   "Links shown in the navigation bar of every page.")
 
 (defun my-site-nav-html ()
-  "Return the navigation bar as an HTML string."
-  (concat "<nav>"
+  "Return the sidebar markup: a hidden toggle, a Menu button and the navigation."
+  (concat "<input type=\"checkbox\" id=\"nav-toggle\" class=\"nav-toggle-input\" aria-label=\"Toggle menu\">"
+          "<label for=\"nav-toggle\" class=\"nav-toggle\">Menu</label>"
+          "<nav>"
+          (format "<a class=\"brand\" href=\"index.html\">%s</a>" my-site-name)
           (mapconcat (lambda (item)
                        (format "<a href=\"%s\">%s</a>" (cdr item) (car item)))
                      my-site-nav "\n")

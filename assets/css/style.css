@@ -5,6 +5,8 @@
   --accent: #b5522b;
   --rule: #e4e1da;
   --measure: 40rem;
+  --sidebar: 17rem;
+  --measure-wide: 75rem;
   --font-text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme: light dark;
@@ -42,26 +44,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* One centred column for every block of the page */
-#preamble,
-#content,
-#postamble {
-  max-width: var(--measure);
-  margin-inline: auto;
-  padding-inline: 1.25rem;
-}
-
-/* Navigation */
-#preamble nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1.4rem;
-  padding: 2.5rem 0 1rem;
-  border-bottom: 1px solid var(--rule);
-  font-family: var(--font-ui);
-  font-size: 1rem;
-}
-
+/* ---------- Sidebar links (shared) ---------- */
 #preamble a {
   color: var(--fg);
   text-decoration: none;
@@ -72,7 +55,90 @@ body {
   color: var(--accent);
 }
 
-/* Headings and text */
+#preamble nav {
+  font-family: var(--font-ui);
+  font-size: 1.2rem;
+}
+
+#preamble nav a {
+  display: block;
+  padding: 0.45rem 0;
+}
+
+#preamble .brand {
+  display: block;
+  margin-bottom: 1.75rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+/* ---------- Content and footer: one centred column ---------- */
+#content,
+#postamble {
+  width: 100%;
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* ---------- Narrow screens (phones in portrait): hidden drawer ---------- */
+#preamble {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 20;
+}
+
+.nav-toggle-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nav-toggle {
+  position: relative;
+  z-index: 30;
+  display: inline-block;
+  margin: 0.9rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.4rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.nav-toggle-input:focus-visible + .nav-toggle {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#preamble nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 10;
+  width: var(--sidebar);
+  max-width: 80vw;
+  padding: 4.5rem 1.25rem 2rem;
+  background: var(--bg);
+  border-right: 1px solid var(--rule);
+  overflow-y: auto;
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+}
+
+#preamble:has(#nav-toggle:checked) nav {
+  transform: none;
+}
+
+#content {
+  padding-top: 4.5rem;
+}
+
+/* ---------- Headings and text ---------- */
 h1.title {
   font-size: 2.6rem;
 }
@@ -106,7 +172,15 @@ blockquote {
   font-style: italic;
 }
 
-/* Footer */
+#content p,
+#content li,
+#content blockquote {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* ---------- Footer ---------- */
 #postamble {
   margin-top: 4rem;
   padding-top: 1.5rem;
@@ -115,14 +189,62 @@ blockquote {
   font-family: var(--font-ui);
   font-size: 0.9rem;
   color: var(--muted);
-
 }
 
 #postamble a {
   color: var(--muted);
 }
 
-/* Gentle entrance animation, skipped for users who prefer less motion */
+/* ---------- Wide screens (laptop landscape): sidebar always visible ---------- */
+@media (min-width: 60rem) {
+  body {
+    display: grid;
+    grid-template-columns: var(--sidebar) minmax(0, 1fr);
+    grid-template-areas:
+      "side main"
+      "side foot";
+  }
+
+  #preamble {
+    position: sticky;
+    top: 0;
+    grid-area: side;
+    align-self: start;
+    height: 100vh;
+  }
+
+  #preamble nav {
+    position: static;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    padding: 2.5rem 1.5rem;
+    transform: none;
+    transition: none;
+  }
+
+  .nav-toggle,
+  .nav-toggle-input {
+    display: none;
+  }
+
+  /* #content { */
+  /*   grid-area: main; */
+  /*   padding-top: 3rem; */
+  /* } */
+  #content,
+  #postamble {
+    max-width: var(--measure-wide);
+    margin-inline: 0;
+    padding-inline: 3rem;
+  }
+  /* #postamble { */
+  /*   max-width: var(--measure-wide); */
+  /*   padding-inline: 2.5rem; */
+  /* } */
+}
+
+/* ---------- Gentle entrance animation, skipped for reduced motion ---------- */
 @media (prefers-reduced-motion: no-preference) {
   #content > * {
     animation: rise 0.6s ease both;
@@ -137,5 +259,11 @@ blockquote {
       opacity: 1;
       transform: none;
     }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  img[src$="running.svg"] {
+    filter: invert(0.9) hue-rotate(180deg);
   }
 }

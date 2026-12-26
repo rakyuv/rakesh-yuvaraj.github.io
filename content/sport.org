@@ -8,7 +8,7 @@ I have been doing a fair amount of cycling and running recenttly and these are p
 <section class="rides">
   <div id="rides-map" role="region" aria-label="Map of my long-distance rides"
        style="height: 70vh; min-height: 420px; border-radius: 12px;"></div>
-  <p class="caption">My long rides since 2024, from Reims to Paris, Lille, Leuven, Enschede (almmost)  and Rouen. Data from Strava. Map data &copy; OpenStreetMap contributors.</p>
+  <p class="caption">My long rides since 2024, from Reims to Paris, Lille, Leuven, Enschede (almost)  and Rouen. Data from Strava. Map data &copy; OpenStreetMap contributors.</p>
 </section>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="assets/js/map.js" defer></script>
