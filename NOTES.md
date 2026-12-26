@@ -9,7 +9,7 @@ bought later.
 
 ## Accounts and tools
 - GitHub: existing professional account. Website repo kept separate.
-- Editor: Emacs on macOS. Git through Magit.
+- Editor: Emacs on macOS. Using publish el to eval-buffer and org-publish website and then Git through Magit.
 - Claude: free plan. Use one Claude Project for planning, short chats per task.
 - Strava API, HAL and Medium: not yet connected.
 
