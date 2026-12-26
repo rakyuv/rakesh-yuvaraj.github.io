@@ -2,8 +2,7 @@
 #+DESCRIPTION: Researcher, philosopher, runner.
 #+OPTIONS: toc:nil num:nil author:nil
 
-I am a postdoctoralresearcher working on point-source methane leak modelling  at University of Reims Champagne-Ardenne in Reims, France. I think
-about philosophy in the margins of the day, and I run to keep my head clear.
+I am a postdoctoralresearcher working on point-source methane leak modelling  at University of Reims Champagne-Ardenne (URCA) in Reims, France. 
 
 This site gathers what I do in one place. My papers are listed under
 [[file:research.html][Research]], my essays under [[file:writing.html][Writing]], and my training
@@ -11,6 +10,5 @@ under [[file:sport.html][Sport]]. For who I am, see [[file:about.html][About]].
 
 * Lately
 
-- A new paper : "High-resolution modeling of methane plumes: Validation and sensitivity experiments to explore emission quantification approaches",  in E S & T now on HAL.
-- An essay on <topic>, published on Medium.
-- A long run through <place>.
+- New paper: /High-resolution modeling of methane plumes: Validation and sensitivity experiments to explore emission quantification approaches/, published in /Environmental Science & technology/ (2026).
+ DOI : [[https://doi.org/10.1021/acs.est.5c15941][10.1021/acs.est.5c15941]] · A preprint of the same article is available on [[https://hal.science/hal-05500324v1][HAL]] .
