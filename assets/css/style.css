@@ -228,20 +228,13 @@ blockquote {
     display: none;
   }
 
-  /* #content { */
-  /*   grid-area: main; */
-  /*   padding-top: 3rem; */
-  /* } */
   #content,
   #postamble {
+    justify-self: center;
+    width: 100%;
     max-width: var(--measure-wide);
-    margin-inline: 0;
-    padding-inline: 3rem;
+    padding-inline: 2.5rem;
   }
-  /* #postamble { */
-  /*   max-width: var(--measure-wide); */
-  /*   padding-inline: 2.5rem; */
-  /* } */
 }
 
 /* ---------- Gentle entrance animation, skipped for reduced motion ---------- */
