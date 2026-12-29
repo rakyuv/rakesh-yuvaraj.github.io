@@ -1,9 +1,18 @@
 #+TITLE: Research
 #+OPTIONS: toc:nil num:nil author:nil
 
-My publications are listed on [[https://hal.science][HAL]]. The list below will be
-added here once you are ready to connect it.
+My research area focuses around turbulent flows. I worked on the correlations between different processes in turbulence in wall-bounded flows during my doctoral thesis.
+
+Since August 2022, I am working on using turbulence modelling for real world applications. This took me to modelling methane (CH$_4$) leaks from point sources in oil and gas sectors and coal mines.
+
+I use Fire Dynamics Simulator  ([[https://pages.nist.gov/fds-smv/][FDS]]), a Large Eddy Simulations (LES) to model these gas leaks at high resolutions (from 1 m spatial resolution to even 4 cm, for sources in centimeter scales). The FDS model lets us to constrain the simulation with meteorological parameters, modelling obstacles such as buildings, forests, and also enables to add high resolution terrain topography features, whenever available.
+
+I am now using FDS to address questions concerning the coal mine emissions monitoring by comparing uncertainties from in-mine instruments, in-situ measurement platforms and remote sensing images from high-resolution satellite images from Tanager ([[https://carbonmapper.org/][Carbon Mapper partnership]]). 
+
+
 
 * Selected papers
-
-- Paper title, venue, year. [[https://hal.science][Link]]
+Paper that shows the feasibility of using FDS in modelling CH$_4$ leaks at high resolution : /High-resolution modeling of methane plumes: Validation and sensitivity experiments to explore emission quantification approaches/, published in /Environmental Science & technology/ (2026).
+  DOI : [[https://doi.org/10.1021/acs.est.5c15941][10.1021/acs.est.5c15941]] · A preprint of the same article is available on [[https://hal.science/hal-05500324v1][HAL]] .
+  
+PhD Thesis: Rakesh Yuvaraj. Analysis of energy cascade in wall-bounded turbulent flows. Mechanics [physics.med-ph]. Centrale Lille Institut, 2021. English. ⟨NNT : 2021CLIL0012⟩. ⟨tel-03710283⟩. Available in this [[https://theses.hal.science/tel-03710283v1][link]]

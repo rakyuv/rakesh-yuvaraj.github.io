@@ -7,6 +7,38 @@
 <meta name="generator" content="Org Mode" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="assets/css/style.css">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
 </head>
 <body>
 <div id="preamble" class="status">
@@ -20,15 +52,31 @@
 <header>
 <h1 class="title">Research</h1>
 </header><p>
-My publications are listed on <a href="https://hal.science">HAL</a>. The list below will be
-added here once you are ready to connect it.
+My research area focuses around turbulent flows. I worked on the correlations between different processes in turbulence in wall-bounded flows during my doctoral thesis.
+</p>
+
+<p>
+Since August 2022, I am working on using turbulence modelling for real world applications. This took me to modelling methane (CH\(_4\)) leaks from point sources in oil and gas sectors and coal mines.
+</p>
+
+<p>
+I use Fire Dynamics Simulator  (<a href="https://pages.nist.gov/fds-smv/">FDS</a>), a Large Eddy Simulations (LES) to model these gas leaks at high resolutions (from 1 m spatial resolution to even 4 cm, for sources in centimeter scales). The FDS model lets us to constrain the simulation with meteorological parameters, modelling obstacles such as buildings, forests, and also enables to add high resolution terrain topography features, whenever available.
+</p>
+
+<p>
+I am now using FDS to address questions concerning the coal mine emissions monitoring by comparing uncertainties from in-mine instruments, in-situ measurement platforms and remote sensing images from high-resolution satellite images from Tanager (<a href="https://carbonmapper.org/">Carbon Mapper partnership</a>). 
 </p>
 <div id="outline-container-org082da5e" class="outline-2">
 <h2 id="org082da5e">Selected papers</h2>
 <div class="outline-text-2" id="text-org082da5e">
-<ul class="org-ul">
-<li>Paper title, venue, year. <a href="https://hal.science">Link</a></li>
-</ul>
+<p>
+Paper that shows the feasibility of using FDS in modelling CH\(_4\) leaks at high resolution : <i>High-resolution modeling of methane plumes: Validation and sensitivity experiments to explore emission quantification approaches</i>, published in <i>Environmental Science &amp; technology</i> (2026).
+  DOI : <a href="https://doi.org/10.1021/acs.est.5c15941">10.1021/acs.est.5c15941</a> · A preprint of the same article is available on <a href="https://hal.science/hal-05500324v1">HAL</a> .
+</p>
+
+<p>
+PhD Thesis: Rakesh Yuvaraj. Analysis of energy cascade in wall-bounded turbulent flows. Mechanics [physics.med-ph]. Centrale Lille Institut, 2021. English. ⟨NNT : 2021CLIL0012⟩. ⟨tel-03710283⟩. Available in this <a href="https://theses.hal.science/tel-03710283v1">link</a>
+</p>
 </div>
 </div>
 </div>

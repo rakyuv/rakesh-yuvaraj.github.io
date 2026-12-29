@@ -2,7 +2,7 @@
 #+DESCRIPTION: Researcher, philosopher, runner.
 #+OPTIONS: toc:nil num:nil author:nil
 
-I am a postdoctoralresearcher working on point-source methane leak modelling  at University of Reims Champagne-Ardenne (URCA) in Reims, France. 
+I am a postdoctoral researcher working on point-source methane leak modelling  in oil/gas facilities and coal mine ventilation shaft, at University of Reims Champagne-Ardenne (URCA) in Reims, France. 
 
 This site gathers what I do in one place. My papers are listed under
 [[file:research.html][Research]], my essays under [[file:writing.html][Writing]], and my training

@@ -260,3 +260,86 @@ blockquote {
     filter: invert(0.9) hue-rotate(180deg);
   }
 }
+
+/* CV page */
+.cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.25rem;
+  margin: 0 0 2rem;
+}
+.cv-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.cv-link img {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.cv h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 2.25rem 0 0.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid currentColor;
+}
+.cv-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cv-item {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 0.25rem 1.25rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px dotted currentColor;
+}
+.cv-item:last-child {
+  border-bottom: none;
+}
+.cv-item strong {
+  display: block;
+  font-weight: 600;
+}
+.cv-date {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.15rem;
+}
+.cv-item a {
+  color: inherit;
+}
+@media (max-width: 30rem) {
+  .cv-item {
+    grid-template-columns: 1fr;
+  }
+}
+/* Logos are black SVGs; invert them in dark mode */
+@media (prefers-color-scheme: dark) {
+  .cv-link img {
+    filter: invert(1);
+  }
+}
+
+.cv-link svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+}
+
+.cv-thesis {
+  display: block;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 0.3rem;
+}
+
+.cv-place {
+  display: block;
+}
